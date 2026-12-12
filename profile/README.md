@@ -14,6 +14,17 @@ EncapsulatorP explores mathematical structures through exact arguments, computat
 
 </div>
 
+## Interactive treasures
+
+[![Mathematical treasures from EncapsulatorP. Logistic swallows, twin primes on a torus, the Riemann hypersphere and repunit towers.](https://raw.githubusercontent.com/EncapsulatorP/.github/main/profile/assets/treasure-showcase.svg)](https://encapsulatorp.com/interactive/)
+
+| Open the exhibit | Follow the result |
+| --- | --- |
+| [8 · Logistic swallows](https://encapsulatorp.com/interactive/?topic=logistic) | [Exact quarter-turn proof](https://encapsulatorp.com/atlas/proofs/logistic-quarter-turn.html) |
+| [10 · Twin primes on a torus](https://encapsulatorp.com/interactive/?topic=twin-torus) | [Exact count of 15 admissible lanes](https://github.com/EncapsulatorP/EncapsulatorP.github.io/blob/fcbb18b1b448aa89047133134cb1b507b7515931/interactive/twin-torus.html#L38) |
+| [15 · Riemann hypersphere](https://encapsulatorp.com/interactive/?topic=riemann-hypersphere) | [Finite computation of the shared state and split](https://encapsulatorp.com/interactive/riemann-hypersphere-deductions.html) |
+| [15b · Repunit towers](https://encapsulatorp.com/interactive/?topic=riemann-optative) | [Exact binary repunit flight](https://encapsulatorp.com/atlas/entries/binary-repunit-flight.html) |
+
 ## Best results
 
 [![One centre, many prime pairs: the Goldbach observatory](https://encapsulatorp.github.io/assets/observatory-header.gif)](https://encapsulatorp.github.io/evidence/)
