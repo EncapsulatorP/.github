@@ -236,3 +236,13 @@ Their source credits and existing signatures remain attached to their work.
 Research direction and original explorations: **Zolton aka Inge / EncapsulatorP**.
 
 With DeepSeek (Nevanlinna contribution and “Convolution Kiss”), Zolton's q–P–? morph video for the header, the site's own Goldbach constellation re-rendered for the banner, and the zebracorn from his Grok video.
+
+## License
+
+Across the organisation's public repositories, code is released under the
+[MIT License](https://github.com/EncapsulatorP/.github/blob/main/LICENSE). Research notes, proofs and figures are released
+under [CC BY 4.0](https://github.com/EncapsulatorP/.github/blob/main/LICENSE-CONTENT.md). Each repository carries its own copy.
+
+<img src="https://raw.githubusercontent.com/EncapsulatorP/EncapsulatorP.github.io/main/assets/onionline.svg" width="420" alt="Onionline: a wireframe torus turns into an onion and then into a Klein bottle. Free the onions from the torus.">
+
+<sub>The “onionline” mark is decorative project artwork and does not modify or restrict either licence.</sub>
