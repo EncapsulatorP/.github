@@ -6,6 +6,8 @@
 
 **Computational mathematics · experimental number theory · dynamical systems**
 
+*For all torus, let’s put our onions in motion.*
+
 EncapsulatorP explores mathematical structures through exact arguments, computational experiments and research tooling.
 
 **[Best results](https://encapsulatorp.github.io/evidence/)** · **[Research atlas](https://encapsulatorp.github.io/#atlas)** · **[Fly the quest](https://encapsulatorp.github.io/treasure-hunt/quest/)** · **[Explore the mathematics → encapsulatorp.github.io](https://encapsulatorp.github.io/#home)**
