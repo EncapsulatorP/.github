@@ -31,16 +31,29 @@ EncapsulatorP explores mathematical structures through exact arguments, computat
 
 [![One centre, many prime pairs: the Goldbach observatory](https://encapsulatorp.github.io/assets/observatory-header.gif)](https://encapsulatorp.github.io/evidence/)
 
-| # | Result | In one line | Status | Open it |
-| ---: | --- | --- | --- | --- |
-| 1 | **The two-factor gate** | Ω(m² − 1) = 2 exactly when m − 1 and m + 1 are both prime (m ≥ 3) | Exact · checked to 200,000 | [Evidence](https://encapsulatorp.github.io/evidence/) |
-| 2 | **Centre and gap** | p = m − d, q = m + d gives p · q = m² − d² | Exact identity | [Observatory](https://encapsulatorp.github.io/#goldbach) |
-| 3 | **The flat tangent hides a cubic** | For the logistic map at r = 1 + √6, four steps move a point by −K·h³ + O(h⁴), K > 0 | Exact · local | [Quest](https://encapsulatorp.github.io/treasure-hunt/quest/) |
-| 4 | **Alternating tower envelope** | Convergence and a sharp envelope for the sign-flipping towers | Written proofs | [Atlas](https://encapsulatorp.github.io/#atlas?entry=tower-envelope) |
-| 5 | **Abel orbit signature** | An asymptotic characterisation of the standard Collatz orbit outcomes | Written proof | [Atlas](https://encapsulatorp.github.io/#atlas?entry=abel-orbit-signature) |
-| 6 | **The defect you can count** | (z² − 1)/(z² + 1) has total Nevanlinna defect 1 + ½ = 3/2 ≤ 2 | Exact · elementary | Quest 4 below |
+### Four flagships
 
-<sub>The order is editorial: exact statements first, then written arguments. Statuses for rows 4 and 5 are the atlas's own labels. Goldbach, twin primes and Collatz themselves remain open.</sub>
+<!-- flagships:start · generated, see tools/update_flagships.py -->
+| Flagship | Status | Strongest result | Tested against | Run it |
+| --- | --- | --- | --- | --- |
+| **[Alternating towers: two phases and a sharp ceiling](https://encapsulatorp.com/atlas/entries/alternating-tower-convergence.html)** | Proved · written proof with a 70-digit decimal check | For every base c > 1 the sign-flipping tower u = c^(−v), v = c^u has exactly one lower and one upper phase. The upper phase never exceeds exp(W₀(1/e)) ≈ 1.3211, reached at c ≈ 2.1318, and every smaller excess above one occurs at exactly two bases. | Contraction constant 4·exp(1/e − 2) ≈ 0.782 on [1, exp(1/e)]. Fixed-point iteration and an independent bisection agree to 48 digits at each sampled base. Baseline: A proof has no baseline. The decimal check is a second route to the same numbers. | `python3 atlas/reproduce.py` in [EncapsulatorP.github.io](https://github.com/EncapsulatorP/EncapsulatorP.github.io) |
+| **[Goldbach diagnostics: exact counts against a calibrated model](https://encapsulatorp.com/#goldbach)** | Computed · every even N up to 100,000 | Exact unordered Goldbach pair counts by integer number-theoretic transform, tested against brute force on small ranges. Against the calibrated Hardy–Littlewood model the normalized residual has mean −0.038 and standard deviation 1.01. | Even N ≤ 100,000. The residual still drifts with log N (slope about −0.129) and its class means across N mod 30 are spread by about 1.12. Baseline: Reciprocal-log density convolution times the singular-series factor, with a two-parameter correction h·exp(α + β/log N). | `python -m unittest discover -s tests -v && python scripts/shattering_mirrors.py --max-n 100000` in [goldbach_busy_collatz](https://github.com/EncapsulatorP/goldbach_busy_collatz) |
+| **[Prime-tower diagnostics: p-adic heights at prime indices](https://github.com/EncapsulatorP/prime-tower-diagnostics#readme)** | Computed · N = 50,000, 5,108 prime indices | For A_n = (6n)!/((3n)!(n!)³), the p-adic heights taken at prime indices have mean cross-base correlation 0.1164, against 0.0923 ± 0.0057 for uniform controls and 0.0949 ± 0.0044 for residue-matched controls. | N = 50,000 after a warm-up of 100, 300 resamples per control. Monte Carlo p = 0.0033, the smallest value 300 resamples can give. Baseline: Uniformly drawn index sets and index sets matched on residue class. | `python3 scripts/prime_index_dependence_test.py` in [prime-tower-diagnostics](https://github.com/EncapsulatorP/prime-tower-diagnostics) |
+| **[Recamán: how the early holes are missed](https://encapsulatorp.com/#recaman)** | Computed · 10,000,000 steps | All 103 catalogue values at or below 10,000,000 are traced through the exact recurrence: 23 were offered as an addition and bypassed by a legal subtraction, 80 were never offered on either branch. The process bit is almost alternating, with same-bit phase slips at rate 0.001084. | 10,000,000 steps. The Θ₃ wheel and the baseline predict alike on this run (\|Δq\| = 0.000011), so the phase slips are the live signal. Baseline: 198 adjacent non-catalogue values for the mechanism trace, and chronological holdouts for the predictors. | `python scripts/analyze_hole_mechanisms.py --check` in [recaman](https://github.com/EncapsulatorP/recaman) |
+<!-- flagships:end -->
+
+<sub>Status labels: **Proved** has a written proof, **Computed** reports a run on the stated finite range, **Open** is a question. This table is generated from [planning/flagships.json](https://github.com/EncapsulatorP/EncapsulatorP.github.io/blob/main/planning/flagships.json), the same record the homepage shows.</sub>
+
+### More exact results
+
+| Result | In one line | Status | Open it |
+| --- | --- | --- | --- |
+| **The flat tangent hides a cubic** | For the logistic map at r = 1 + √6, four steps move a point by −K·h³ + O(h⁴), K > 0 | Exact · local | [Quest](https://encapsulatorp.github.io/treasure-hunt/quest/) |
+| **Abel orbit signature** | An asymptotic characterisation of the standard Collatz orbit outcomes | Written proof | [Atlas](https://encapsulatorp.github.io/#atlas?entry=abel-orbit-signature) |
+
+**Coordinates the exhibits use** (elementary identities, kept where they do their work): the two-factor gate Ω(m² − 1) = 2 exactly when m − 1 and m + 1 are both prime, checked to 200,000 · [Evidence](https://encapsulatorp.github.io/evidence/); centre and gap, p = m − d and q = m + d give p · q = m² − d² · [Observatory](https://encapsulatorp.github.io/#goldbach); the Nevanlinna defect of (z² − 1)/(z² + 1), 1 + ½ = 3/2 ≤ 2 · Quest 4 below.
+
+<sub>The Abel status is the atlas's own label. Goldbach, twin primes and Collatz themselves remain open.</sub>
 
 ## Most promising ideas · next treasure paths
 
